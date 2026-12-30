@@ -1,7 +1,6 @@
 ---
 name: apple-contacts
 description: Search and view Apple Contacts from the command line using apple-contacts CLI. Use when asked to search, list, show, or export contacts, find birthdays, browse contact groups, or look up people by name, email, phone, organization, or address. Read-only access using Apple's native Contacts Framework for fast, reliable lookups.
-metadata: {"clawdbot":{"emoji":"📇","requires":{"bins":["apple-contacts"]}}}
 ---
 
 # Apple Contacts
